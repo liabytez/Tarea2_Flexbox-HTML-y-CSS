@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, 'Arial', sans-serif;
+    background-color: #f0f0f0;
+}
+
+header {
+    background-color: #1b1f1d;
+}
+
+.titulo {
+    display: flex;
+    justify-self: left;
+    color: #58abf8;
+}
+
+.botones {
+    display: flex;
+    justify-self: right;
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+}
+
+.menu {
+    background-color: #1b1f1d;
+}
+
+.categoria {
+    
+}
