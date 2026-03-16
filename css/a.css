@@ -13,26 +13,83 @@ header {
     background-color: #1b1f1d;
 }
 
-.titulo {
-    display: flex;
-    justify-self: left;
-    color: #58abf8;
-}
-
-.botones {
-    display: flex;
-    justify-self: right;
-}
-
 section {
     display: flex;
     flex-direction: row;
 }
 
-.menu {
-    background-color: #1b1f1d;
+h3 {
+    margin-bottom: 0.6rem;
+
+}
+
+.titulo {
+    color: #58abf8;
+    float: left;
+    margin-left: 0.5rem;
+}
+
+.vertical {
+    ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        width: 200px;
+        background-color: #1b1f1d;
+        text-align: left;
+    }
+
+    li {
+        border-bottom: 1px solid #4b4b4b;
+    }
+
+    li a {
+        display: block;
+        color: gainsboro;
+        padding: 8px 16px;
+        text-decoration: none;
+    }
+
+    li a:hover {
+        background-color: #555555;
+        color: white;
+    }
+
 }
 
 .categoria {
-    
+    background-color: #1b1f1d;
+    color: #58abf8;
+    text-align: left;
+    padding: 0.5rem;
+}
+
+.menu {
+    ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #1b1f1d;
+    }
+
+    ul li {
+        float: right;
+    }
+
+    ul li a {
+        display: block;
+        color: white;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+    }
+
+    ul li a:hover {
+        background-color: #111111;
+    }
+}
+
+.doc {
+    margin: 1.5rem;
 }
